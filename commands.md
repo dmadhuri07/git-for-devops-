@@ -1,6 +1,4 @@
-## Git Commands – Beginner Friendly Notes
-
-1. Git Setup & Configuration
+⚙️ Git Setup & Configuration
 
 Commands used to set your identity in Git.
 
@@ -8,19 +6,20 @@ Set username
 git config --global user.name "dmadhuri07"
 
 Set email
-git config --global user.email "madhuridixit1201@gmail.com"
+git config --global user.email "madhuridixit1201@gmail.com
+"
 
 Check current configuration
 git config --list
 
-2. Initialize a Repository
+📁 Initialize a Repository
 
 Used to start Git tracking in a project folder.
 
-Initialize git repository
+Initialize Git repository
 git init
 
-3. Basic Linux Commands (Used with Git)
+🖥️ Basic Linux Commands (Used with Git)
 
 Helpful commands to manage files and folders.
 
@@ -42,18 +41,18 @@ rm nibba.txt
 Change directory
 cd git-for-devops
 
-4. Git Status & Tracking
+📌 Git Status & Tracking
 
-Used to check file states in Git.
+Used to check the current state of files.
 
 Check repository status
 git status
 
-5. Staging Files
+➕ Staging Files
 
-Used to move files to staging area.
+Used to move files to the staging area.
 
-Add single file
+Add a single file
 git add nibba.txt
 
 Add multiple files
@@ -62,9 +61,9 @@ git add nibba.txt nibbi.txt
 Add all files
 git add .
 
-6. Unstaging Files
+➖ Unstaging Files
 
-Used to remove files from staging without deleting.
+Used to remove files from staging without deleting them.
 
 Remove file from staging
 git rm --cached nibba.txt
@@ -72,9 +71,9 @@ git rm --cached nibba.txt
 Restore staged file
 git restore --staged nibba.txt
 
-7. Committing Changes
+💾 Committing Changes
 
-Used to save changes permanently.
+Used to save changes permanently in Git.
 
 Commit changes
 git commit -m "adding nibba nibbi"
@@ -82,9 +81,9 @@ git commit -m "adding nibba nibbi"
 Commit updated file
 git commit -m "added changes to nibba"
 
-8. Restoring Files
+♻️ Restoring Files
 
-Used to undo changes.
+Used to undo file changes.
 
 Restore deleted file
 git restore nibba.txt
@@ -92,30 +91,30 @@ git restore nibba.txt
 Restore modified file
 git restore nibbi.txt
 
-9. Viewing History
+🕒 Viewing History
 
 Used to see commit history.
 
 View commit log
 git log
 
-10. Branching
+🌿 Branching
 
 Used to create and manage branches.
 
-Create new branch
+Create a new branch
 git checkout -b dev
 
 Switch branch
 git checkout dev
 
-Switch back to master
+Switch back to master branch
 git checkout master
 
-List branches
+List all branches
 git branch
 
-11. Working with Multiple Files
+📂 Working with Multiple Files
 
 Practical file operations during Git workflow.
 
@@ -128,9 +127,9 @@ git add nishant.txt
 Commit file
 git commit -m "adding nishant"
 
-12. Command History
+📜 Command History
 
-Used to see all executed commands.
+Used to see all previously executed commands.
 
 View command history
 history
