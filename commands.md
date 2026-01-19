@@ -1,4 +1,6 @@
-⚙️ Git Setup & Configuration
+## ⚙️ Git Setup & Configuration
+
+
 
 Commands used to set your identity in Git.
 
@@ -12,14 +14,17 @@ git config --global user.email "madhuridixit1201@gmail.com
 Check current configuration
 git config --list
 
-📁 Initialize a Repository
+
+## 📁 Initialize a Repository
 
 Used to start Git tracking in a project folder.
 
 Initialize Git repository
 git init
 
-🖥️ Basic Linux Commands (Used with Git)
+
+
+## 🖥️ Basic Linux Commands (Used with Git)
 
 Helpful commands to manage files and folders.
 
@@ -41,14 +46,18 @@ rm nibba.txt
 Change directory
 cd git-for-devops
 
-📌 Git Status & Tracking
+
+
+## 📌 Git Status & Tracking
 
 Used to check the current state of files.
 
 Check repository status
 git status
 
-➕ Staging Files
+
+
+## ➕ Staging Files
 
 Used to move files to the staging area.
 
@@ -61,7 +70,9 @@ git add nibba.txt nibbi.txt
 Add all files
 git add .
 
-➖ Unstaging Files
+
+
+## ➖ Unstaging Files
 
 Used to remove files from staging without deleting them.
 
@@ -71,7 +82,9 @@ git rm --cached nibba.txt
 Restore staged file
 git restore --staged nibba.txt
 
-💾 Committing Changes
+
+
+## 💾 Committing Changes
 
 Used to save changes permanently in Git.
 
@@ -81,7 +94,9 @@ git commit -m "adding nibba nibbi"
 Commit updated file
 git commit -m "added changes to nibba"
 
-♻️ Restoring Files
+
+
+## ♻️ Restoring Files
 
 Used to undo file changes.
 
@@ -91,14 +106,18 @@ git restore nibba.txt
 Restore modified file
 git restore nibbi.txt
 
-🕒 Viewing History
+
+
+## 🕒 Viewing History
 
 Used to see commit history.
 
 View commit log
 git log
 
-🌿 Branching
+
+
+## 🌿 Branching
 
 Used to create and manage branches.
 
@@ -114,7 +133,9 @@ git checkout master
 List all branches
 git branch
 
-📂 Working with Multiple Files
+
+
+## 📂 Working with Multiple Files
 
 Practical file operations during Git workflow.
 
@@ -127,7 +148,9 @@ git add nishant.txt
 Commit file
 git commit -m "adding nishant"
 
-📜 Command History
+
+
+## 📜 Command History
 
 Used to see all previously executed commands.
 
