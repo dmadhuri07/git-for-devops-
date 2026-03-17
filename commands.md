@@ -156,3 +156,54 @@ Used to see all previously executed commands.
 
 View command history
 history
+
+
+## Check Changes
+git diff
+git diff --staged
+
+
+## Undo
+git reset --soft HEAD~1
+git reset --hard HEAD~1
+git restore file.txt
+
+
+## Branching
+git branch
+git branch dev
+git checkout dev
+git checkout -b feature
+git checkout master
+
+
+## Merge
+git merge dev
+
+## Remote (GitHub)
+git remote add origin https://github.com/username/repo.git
+git remote -v
+
+
+## Push
+git push origin master
+git push -u origin master
+
+
+## Pull
+git pull origin master
+
+
+## Clone
+git clone https://github.com/username/repo.git
+
+
+## Stash
+git stash
+git stash apply
+git stash list
+
+
+## Tag
+git tag v1.0
+git push origin v1.0
