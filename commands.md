@@ -156,3 +156,27 @@ Used to see all previously executed commands.
 
 View command history
 history
+
+
+## Linux Commands
+ls
+pwd
+clear
+mkdir project
+cd project
+touch file.txt
+rm file.txt
+rm -r folder
+cp file.txt backup.txt
+cp -r folder1 folder2
+mv file.txt /path/
+cat file.txt
+less file.txt
+grep "text" file.txt
+whoami
+history
+chmod 777 file.txt
+ps aux
+kill <pid>
+df -h
+du -h
